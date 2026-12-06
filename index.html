@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Discover clever home organization products and practical finds for everyday living.">
+  <title>HOME FINDS WORLD — Thoughtful Finds for Everyday Living</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement">Clever discoveries for a calmer, more organized home</div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Home Finds World homepage">HOME FINDS <span>WORLD</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav id="mainNav" aria-label="Main navigation">
+      <a href="#discover">Discover</a>
+      <a href="#collections">Collections</a>
+      <a href="#about">About</a>
+      <a href="#disclosure">Disclosure</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">THOUGHTFUL FINDS. EVERYDAY EASE.</p>
+        <h1>Make room for<br><em>better living.</em></h1>
+        <p class="hero-text">Discover clever home organizers, space-saving ideas and useful little finds that make everyday routines feel simpler.</p>
+        <a class="button button-dark" href="#discover">Explore our finds <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="hero-image" role="img" aria-label="Bright, organized minimalist kitchen"></div>
+    </section>
+
+    <section class="intro section" id="about">
+      <p class="eyebrow">WELCOME TO HOME FINDS WORLD</p>
+      <h2>Useful things, thoughtfully found.</h2>
+      <p>We curate ideas and products designed to help make your home feel more organized, comfortable and functional. Our focus is on practical discoveries—not more clutter.</p>
+    </section>
+
+    <section class="section" id="collections">
+      <div class="section-heading">
+        <div><p class="eyebrow">BROWSE BY SPACE</p><h2>Explore collections</h2></div>
+      </div>
+      <div class="collection-grid">
+        <a class="collection collection-kitchen" href="#discover" data-collection="Kitchen"><span>01 / KITCHEN</span><strong>Make space<br>for ease.</strong></a>
+        <a class="collection collection-bedroom" href="#discover" data-collection="Bedroom"><span>02 / BEDROOM</span><strong>A place for<br>everything.</strong></a>
+        <a class="collection collection-bath" href="#discover" data-collection="Bathroom"><span>03 / BATHROOM</span><strong>Small changes,<br>calmer routines.</strong></a>
+      </div>
+    </section>
+
+    <section class="section products-section" id="discover">
+      <div class="section-heading products-heading">
+        <div><p class="eyebrow">THE DISCOVERY EDIT</p><h2>Clever finds to explore</h2></div>
+        <p class="section-note">A starting collection of product ideas. Retailer links will be added after they are checked.</p>
+      </div>
+      <div class="filters" role="group" aria-label="Filter products">
+        <button class="filter active" data-filter="All">All finds</button>
+        <button class="filter" data-filter="Kitchen">Kitchen</button>
+        <button class="filter" data-filter="Bedroom">Bedroom</button>
+        <button class="filter" data-filter="Bathroom">Bathroom</button>
+      </div>
+      <div class="product-grid" id="productGrid">
+        <article class="product-card" data-category="Kitchen">
+          <div class="product-art art-one"><span class="art-label">KITCHEN</span><div class="art-shape"></div></div>
+          <div class="product-info"><p class="product-type">SPACE-SAVING IDEA</p><h3>Expandable Drawer Organizer</h3><p>A flexible way to sort utensils and everyday kitchen essentials.</p><span class="availability">Product research — retailer link coming soon</span></div>
+        </article>
+        <article class="product-card" data-category="Kitchen">
+          <div class="product-art art-two"><span class="art-label">KITCHEN</span><div class="art-shape"></div></div>
+          <div class="product-info"><p class="product-type">STORAGE IDEA</p><h3>Sliding Under-Sink Rack</h3><p>Make awkward cabinet space easier to access and organize.</p><span class="availability">Product research — retailer link coming soon</span></div>
+        </article>
+        <article class="product-card" data-category="Bathroom">
+          <div class="product-art art-three"><span class="art-label">BATHROOM</span><div class="art-shape"></div></div>
+          <div class="product-info"><p class="product-type">EVERYDAY ESSENTIAL</p><h3>Rotating Counter Organizer</h3><p>Keep frequently used bathroom items together and within reach.</p><span class="availability">Product research — retailer link coming soon</span></div>
+        </article>
+        <article class="product-card" data-category="Bedroom">
+          <div class="product-art art-four"><span class="art-label">BEDROOM</span><div class="art-shape"></div></div>
+          <div class="product-info"><p class="product-type">CLOSET IDEA</p><h3>Foldable Storage Box</h3><p>A simple option for grouping seasonal items and accessories.</p><span class="availability">Product research — retailer link coming soon</span></div>
+        </article>
+        <article class="product-card" data-category="Bedroom">
+          <div class="product-art art-five"><span class="art-label">BEDROOM</span><div class="art-shape"></div></div>
+          <div class="product-info"><p class="product-type">ORGANIZATION IDEA</p><h3>Drawer Divider Set</h3><p>Separate small items so they are easier to find.</p><span class="availability">Product research — retailer link coming soon</span></div>
+        </article>
+        <article class="product-card" data-category="Bathroom">
+          <div class="product-art art-six"><span class="art-label">BATHROOM</span><div class="art-shape"></div></div>
+          <div class="product-info"><p class="product-type">WALL STORAGE IDEA</p><h3>Wall-Mounted Storage Rack</h3><p>Use vertical space for selected bathroom or utility essentials.</p><span class="availability">Product research — retailer link coming soon</span></div>
+        </article>
+      </div>
+      <p class="empty-state" id="emptyState" hidden>No products in this collection yet. Check back soon.</p>
+    </section>
+
+    <section class="quote-band">
+      <p class="eyebrow">A LITTLE MORE ORDER</p>
+      <h2>Less searching.<br><em>More living.</em></h2>
+    </section>
+
+    <section class="newsletter section">
+      <p class="eyebrow">THE OCCASIONAL GOOD FIND</p>
+      <h2>Discover something useful.</h2>
+      <p>Follow along for new product discoveries and practical home organization ideas.</p>
+      <div class="social-links">
+        <a href="#" aria-label="Add your TikTok profile link">TikTok profile coming soon</a>
+        <a href="#" aria-label="Add your Instagram profile link">Instagram profile coming soon</a>
+      </div>
+    </section>
+  </main>
+
+  <footer id="disclosure">
+    <a class="brand footer-brand" href="#">HOME FINDS <span>WORLD</span></a>
+    <p>Thoughtful finds for everyday living.</p>
+    <div class="footer-disclosure"><strong>Affiliate disclosure:</strong> Some links on this website may eventually be affiliate links. If you purchase through an eligible link, we may earn a commission at no additional cost to you. Product links and partnerships will be identified clearly. This starter website currently contains no active affiliate links and does not process orders or payments.</div>
+    <small>© <span id="year"></span> HOME FINDS WORLD. All rights reserved.</small>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
